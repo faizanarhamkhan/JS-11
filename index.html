@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <button id="btn1">One Way</button>
+        <button id="btn2">Return</button>
+    </div>
+    <div>
+        <input type="date" name="" id="date1" >
+        <input type="date" name="" id="date2" >
+    </div>
+
+
+
+    <script>
+let onebtn = document.getElementById('btn1');
+let twobtn = document.getElementById('btn2');
+let onedate = document.getElementById('date1');
+let twodate = document.getElementById('date2');
+
+onebtn.addEventListener('click', function(){
+    onedate.className = 'active';
+    twobtn.className = '';
+    twodate.disabled = true;
+})
+ 
+twobtn.addEventListener('click',function(){
+    twobtn.className = 'active';
+    onedate.className = '';
+    twodate.disabled = false;
+})
+
+
+
+    </script>
+</body>
+</html>
